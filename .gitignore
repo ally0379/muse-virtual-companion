@@ -1,0 +1,22 @@
+# Personal companion data: never publish a real user's companion
+/album/
+/wardrobe/
+/scenes/
+/stories/
+/backup/
+/state.json
+/proactive-log.md
+*.mp3
+*.wav
+# But keep the bundled example images
+!examples/**/album/
+!examples/**/album/*.webp
+
+# Secrets and local config
+.env
+*.key
+credentials*
+
+# OS and editor noise
+.DS_Store
+__pycache__/

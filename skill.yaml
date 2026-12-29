@@ -1,0 +1,5 @@
+name: "virtual_companion"
+title: "Virtual Companion"
+description: "Build and maintain an adult fictional virtual companion with eight reference cards, consistent selfies, a dedicated voice, a virtual daily life and proactive sharing. Use when the user wants a virtual partner, AI companion or character who proactively sends daily updates and selfies."
+category: "Work and knowledge"
+include_in_prompt: false
